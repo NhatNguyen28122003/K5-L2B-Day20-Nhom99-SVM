@@ -1,0 +1,61 @@
+label_id,clip,frame,track_id,label,qc_code,severity,rule_id,ambiguous_pending,note
+L001,clip_002,0,0,traffic_light,,,,,CHƯA KIỂM — mở CVAT clip_002 frame 0 track #0
+L002,clip_002,7,1,traffic_light,,,,,CHƯA KIỂM — mở CVAT clip_002 frame 7 track #1
+L003,clip_002,14,2,traffic_light,,,,,CHƯA KIỂM — mở CVAT clip_002 frame 14 track #2
+L004,clip_002,21,3,traffic_light,,,,,CHƯA KIỂM — mở CVAT clip_002 frame 21 track #3
+L005,clip_002,28,4,traffic_light,,,,,CHƯA KIỂM — mở CVAT clip_002 frame 28 track #4
+L006,clip_002,35,9,traffic_sign,,,,,CHƯA KIỂM — mở CVAT clip_002 frame 35 track #9
+L007,clip_002,42,8,traffic_light,,,,,CHƯA KIỂM — mở CVAT clip_002 frame 42 track #8
+L008,clip_002,49,15,lane,,,,,CHƯA KIỂM — mở CVAT clip_002 frame 49 track #15
+L009,clip_004,0,0,road_curb,,,,,CHƯA KIỂM — mở CVAT clip_004 frame 0 track #0
+L010,clip_004,7,1,road_curb,,,,,CHƯA KIỂM — mở CVAT clip_004 frame 7 track #1
+L011,clip_004,7,3,lane,,,,,CHƯA KIỂM — mở CVAT clip_004 frame 7 track #3
+L012,clip_004,14,2,lane,,,,,CHƯA KIỂM — mở CVAT clip_004 frame 14 track #2
+L013,clip_004,21,4,traffic_sign,,,,,CHƯA KIỂM — mở CVAT clip_004 frame 21 track #4
+L014,clip_004,35,0,road_curb,,,,,CHƯA KIỂM — mở CVAT clip_004 frame 35 track #0
+L015,clip_004,42,0,road_curb,,,,,CHƯA KIỂM — mở CVAT clip_004 frame 42 track #0
+L016,clip_004,49,0,road_curb,,,,,CHƯA KIỂM — mở CVAT clip_004 frame 49 track #0
+L017,clip_011,0,0,lane,,,,,CHƯA KIỂM — mở CVAT clip_011 frame 0 track #0
+L018,clip_011,7,9,lane,,,,,CHƯA KIỂM — mở CVAT clip_011 frame 7 track #9
+L019,clip_011,14,10,lane,,,,,CHƯA KIỂM — mở CVAT clip_011 frame 14 track #10
+L020,clip_011,21,11,lane,,,,,CHƯA KIỂM — mở CVAT clip_011 frame 21 track #11
+L021,clip_011,28,13,lane,,,,,CHƯA KIỂM — mở CVAT clip_011 frame 28 track #13
+L022,clip_011,35,3,lane,,,,,CHƯA KIỂM — mở CVAT clip_011 frame 35 track #3
+L023,clip_011,42,4,lane,,,,,CHƯA KIỂM — mở CVAT clip_011 frame 42 track #4
+L024,clip_011,49,6,lane,,,,,CHƯA KIỂM — mở CVAT clip_011 frame 49 track #6
+L025,clip_289,0,0,traffic_light,,,,,CHƯA KIỂM — mở CVAT clip_289 frame 0 track #0
+L026,clip_289,7,1,traffic_light,,,,,CHƯA KIỂM — mở CVAT clip_289 frame 7 track #1
+L027,clip_289,14,2,traffic_light,,,,,CHƯA KIỂM — mở CVAT clip_289 frame 14 track #2
+L028,clip_289,21,3,traffic_light,,,,,CHƯA KIỂM — mở CVAT clip_289 frame 21 track #3
+L029,clip_289,28,4,traffic_light,,,,,CHƯA KIỂM — mở CVAT clip_289 frame 28 track #4
+L030,clip_289,35,5,traffic_light,,,,,CHƯA KIỂM — mở CVAT clip_289 frame 35 track #5
+L031,clip_289,42,6,traffic_light,,,,,CHƯA KIỂM — mở CVAT clip_289 frame 42 track #6
+L032,clip_289,49,7,traffic_sign,,,,,CHƯA KIỂM — mở CVAT clip_289 frame 49 track #7
+L033,clip_354,0,0,lane,,,,,CHƯA KIỂM — mở CVAT clip_354 frame 0 track #0
+L034,clip_354,7,1,lane,,,,,CHƯA KIỂM — mở CVAT clip_354 frame 7 track #1
+L035,clip_354,14,2,road_curb,,,,,CHƯA KIỂM — mở CVAT clip_354 frame 14 track #2
+L036,clip_354,21,4,road_curb,,,,,CHƯA KIỂM — mở CVAT clip_354 frame 21 track #4
+L037,clip_354,28,3,road_curb,,,,,CHƯA KIỂM — mở CVAT clip_354 frame 28 track #3
+L038,clip_354,35,5,road_curb,,,,,CHƯA KIỂM — mở CVAT clip_354 frame 35 track #5
+L039,clip_354,42,6,traffic_light,,,,,CHƯA KIỂM — mở CVAT clip_354 frame 42 track #6
+L040,clip_354,49,7,traffic_light,,,,,CHƯA KIỂM — mở CVAT clip_354 frame 49 track #7
+L041,clip_406,0,1,road_curb,,,,,CHƯA KIỂM — mở CVAT clip_406 frame 0 track #1
+L042,clip_406,7,4,road_curb,,,,,CHƯA KIỂM — mở CVAT clip_406 frame 7 track #4
+L043,clip_406,27,2,road_curb,,,,,CHƯA KIỂM — mở CVAT clip_406 frame 27 track #2
+L044,clip_406,35,4,road_curb,,,,,CHƯA KIỂM — mở CVAT clip_406 frame 35 track #4
+L045,clip_406,42,0,lane,,,,,CHƯA KIỂM — mở CVAT clip_406 frame 42 track #0
+L046,clip_406,42,4,road_curb,,,,,CHƯA KIỂM — mở CVAT clip_406 frame 42 track #4
+L047,clip_406,46,3,road_curb,,,,,CHƯA KIỂM — mở CVAT clip_406 frame 46 track #3
+L048,clip_406,49,3,road_curb,,,,,CHƯA KIỂM — mở CVAT clip_406 frame 49 track #3
+L049,clip_226,,,,,,,,CHƯA CÓ — lấy mẫu từ N99_clip_226_team-gold.xml khi đã phân xử
+L050,clip_226,,,,,,,,CHƯA CÓ — lấy mẫu từ N99_clip_226_team-gold.xml khi đã phân xử
+L051,clip_226,,,,,,,,CHƯA CÓ — lấy mẫu từ N99_clip_226_team-gold.xml khi đã phân xử
+L052,clip_226,,,,,,,,CHƯA CÓ — lấy mẫu từ N99_clip_226_team-gold.xml khi đã phân xử
+L053,clip_226,,,,,,,,CHƯA CÓ — lấy mẫu từ N99_clip_226_team-gold.xml khi đã phân xử
+L054,clip_226,,,,,,,,CHƯA CÓ — lấy mẫu từ N99_clip_226_team-gold.xml khi đã phân xử
+L055,clip_226,,,,,,,,CHƯA CÓ — lấy mẫu từ N99_clip_226_team-gold.xml khi đã phân xử
+L056,clip_226,,,,,,,,CHƯA CÓ — lấy mẫu từ N99_clip_226_team-gold.xml khi đã phân xử
+L057,clip_226,,,,,,,,CHƯA CÓ — lấy mẫu từ N99_clip_226_team-gold.xml khi đã phân xử
+L058,clip_226,,,,,,,,CHƯA CÓ — lấy mẫu từ N99_clip_226_team-gold.xml khi đã phân xử
+L059,clip_226,,,,,,,,CHƯA CÓ — lấy mẫu từ N99_clip_226_team-gold.xml khi đã phân xử
+L060,clip_226,,,,,,,,CHƯA CÓ — lấy mẫu từ N99_clip_226_team-gold.xml khi đã phân xử
